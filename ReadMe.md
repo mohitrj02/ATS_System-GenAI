@@ -1,5 +1,6 @@
 # 📄 Smart ATS System using Generative AI
 
+## 📸 Application UI Preview
 ![Smart ATS UI](images/ats_ui.png)
 
 ## 📌 Project Overview
